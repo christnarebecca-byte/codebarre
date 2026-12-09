@@ -1,0 +1,16 @@
+{
+  "name": "quagga",
+  "version": "1.0.0",
+  "description": "Application de lecture de codes-barres EAN-13",
+  "license": "ISC",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "sqlite3": "^5.1.7"
+  }
+}
